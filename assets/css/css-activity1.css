@@ -1,0 +1,20 @@
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    height: 300px;
+    width: 700px;
+    text-align: center;
+}
+
+.row1 {
+    background-color: rgba(248, 15, 7, 0.342);
+}
+
+img {
+    width: 40px;
+}
+
+.row2, .row4, .row6 {
+    background-color: antiquewhite;
+}
+

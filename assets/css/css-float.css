@@ -1,0 +1,64 @@
+body{
+    font-family: sans-serif;
+}
+
+.container{
+    border: 2px solid #333;
+    padding: 10px;
+    margin: 20px;
+    overflow: auto;
+    /* Fixes float issue so the container includes floated element. */
+}
+
+.box{
+    width: 120px;
+    height: 120px;
+    color: white;
+    text-align: center;
+    margin: 5px;
+}
+
+.left{
+    background-color: teal;
+    float: left;
+}
+
+.right{
+    background-color: tomato;
+    float: right;
+}
+
+/* CLEAR NONE (default) 
+   -does not avoid float
+   -TEXT stays besides floated element if there is a space
+*/
+
+.clear-none{
+    clear: none;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+/* CLEAT LEFT */
+.clear-left{
+    clear: left;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+/* CLEAT RIGHT */
+.clear-right{
+    clear: right;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+/* CLEAT BOTH 
+     -moves the elements blow both LEFT and RIGHT floats
+     -safest option when you want a new line below all fleats
+*/
+.clear-both{
+    clear: both;
+    background-color: lightgray;
+    padding: 10px;
+}

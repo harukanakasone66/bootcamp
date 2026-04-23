@@ -1,0 +1,11 @@
+table, th, td{
+    border: 1px solid rgb(88, 80, 80);
+    width: 350px;
+    empty-cells: show;  /* hide or show*/
+    border-collapse: separate; /*collapse or separate*/
+    border-spacing: 25px 15px; 
+}
+
+
+
+

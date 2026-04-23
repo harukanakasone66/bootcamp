@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS BOX MODEL</title>
+    <link rel="stylesheet" href="assets/css/css-box-model.css">
+</head>
+<body>
+    <h1>CSS Box Model</h1>
+
+    <div class="box-model">
+        content
+    </div>
+
+    <h2>Margin and Padding</h2>
+    <p>Normal Lorem ipsum dolor, sit amet consectetur adipisicing elit. Suscipit eaque provident nihil dolor, sunt consectetur deserunt obcaecati eum sit consequuntur.</p>
+
+    <p class="margin">margin Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque aliquam animi modi tempore quas eum harum ex similique. Aut, commodi.</p>
+
+    <p class="h-margin">Horizontal margin Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque consequatur magni accusamus perferendis vitae ipsum provident aliquam quidem similique harum.</p>
+
+    <p class="v-margin">Vertical margin Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius alias sunt illo rerum maiores sint deserunt necessitatibus totam aliquid similique?</p>
+
+    <p class="specific-margin">Specific margin Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem ipsum provident cum unde fuga? Necessitatibus autem voluptas ab soluta et.</p>
+    
+    <h2>Padding</h2>
+    <p>The padding property sets the spece inside the elemet.</p>
+    <div class="padding">Paddinng Example</div>
+
+    <h2>Border</h2>
+    <p>The border property adds a border to the element.</p>
+    <div class="border">Border Example</div>
+
+    <h2>Border Redius</h2>
+    <p>border-radius makes the corner rounded.</p>
+    <div class="radius">Border Radius Example</div>
+
+    <h2>Overflow</h2>
+    <p>overflow: hidden</p>
+    <div class="hidden">
+        This is an example of overflow hidden. The exra content will not be visible
+    </div>
+
+    <p>overflow:scroll</p>
+    <div class="scroll">
+        This is an example of overflow scroll. A scrollbar will appear if the content is larger than the box.
+    </div>
+
+    <h2>Box Shadow</h2>
+    <p>The box-shadow property adds a shadow.</p>
+    <div class="shadow">Box Shadow Example</div>
+
+    <h2>Box Sizing</h2>
+    <p>Default: box -sizing: content-box</p>
+
+    <div class="content-box">Content Box Example</div>
+
+    <!-- total  が250になる -->
+    <p>
+        width = 200px <br>
+        padding = 20px + 20px <br>
+        border = 5px + 5px <br>
+
+        Actual width = 250px
+    </p>
+
+    <div class="border-box">Border Box Example</div>
+    <p>Total width = 200px <br>padding and border are included <br>
+        content becomes smaller.
+    </p>
+</body>
+</html>

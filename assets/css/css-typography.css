@@ -1,0 +1,148 @@
+*{
+    font-family: sans-serif;
+}
+
+.color-name {
+    color: salmon;
+}
+
+.rgb {
+    color: rgb(250, 128, 114);
+    opacity: 0.7;
+}
+
+.rgba {
+    color: rgba(250, 128, 114, 0.3)
+}
+.hexcode {
+    color: #0b5c23;
+}
+
+.serif{
+    font-family: serif;
+}
+
+.sans-serif{
+    font-family: sans-serif;
+}
+
+.monospace{
+    font-family: monospace;
+}
+
+/* 16px is default size for all element except heading. px: fix */
+.fs-in-px{
+    font-size: 32px;
+}
+
+/* 1em is 16px : default. em is used for CSS, px can be used for any use */
+.fs-in-em{
+    font-size: 2em;
+}
+
+.fs-in-percent{
+    font-size: 200%;
+}
+
+.parent-size{
+    font-size: 20px;
+}
+
+.child-size-1{
+    font-size: 16px;
+}
+
+/* 1em, 100% =relative depending parent */
+.child-size-2{
+    font-size: 200%;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+.fw-bolder{
+    font-weight: bolder;
+}
+
+.lighter{
+    font-weight: lighter;
+}
+
+
+.fw-500{
+    font-weight: 500; /* 100-900 */
+}
+
+.font-style-normal{
+    font-style: normal;
+}
+
+.font-style-italic{
+    font-style: italic;
+}
+
+.font-style-oblique {
+    font-style: oblique;
+}
+
+.text-uppercase{
+    text-transform: uppercase;
+}
+
+.text-lowercase{
+    text-transform: lowercase;
+}
+
+.text-capitalize{
+    text-transform: capitalize;
+}
+
+.text-overline{
+    text-decoration: overline;
+}
+
+.text-line-through{
+    text-decoration: line-through;
+}
+
+.text-underline{
+    text-decoration: underline;
+}
+
+.text-left{
+    text-align: left;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-right{
+    text-align: right;
+}
+
+/* h-shadow v-shadow blur-redious color */
+.text-shadow{
+    text-shadow: 3px 3px 4px red; /* h-shadow v-shadow blur-redious color */
+}
+
+.text-indent-px{
+    text-indent: 50px;
+}
+
+.text-indent-percent{
+    text-indent: 5%;
+}
+
+.text-indent-em {
+    text-indent: 5em;
+}
+
+.letter-spacing{
+    letter-spacing: 3px;
+}
+
+.word-spacing{
+    word-spacing: 5px;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layouting | Float</title>
+    <link rel="stylesheet" href="assets/css/css-float.css">
+</head>
+<body>
+    <h2>Float Left and Right</h2>
+
+    <!-- Example #1: clear:none-->
+     <div class="container">
+        <div class="box left">Left</div>
+        <div class="box right">Right</div>
+
+        <p class="clear-none">
+            This text stays beside floats if space allows
+        </p>
+     </div>
+    
+
+     <!-- Example #2: clear:left-->
+     <div class="container">
+        <div class="box left">Left</div>
+
+        <p class="clear-left">
+            This moves below the left floated element.
+        </p>
+     </div>
+
+     <!-- Example #3: clear:right-->
+     <div class="container">
+        <div class="box right">Right</div>
+
+        <p class="clear-right">
+            This moves below the right floated element.
+        </p>
+     </div>
+
+     <!-- Example #4: clear:both-->
+     <div class="container">
+        <div class="box left">Left</div>
+        <div class="box right">Right</div>
+
+        <p class="clear-both">
+            This moves below both left and right floats
+        </p>
+     </div>
+    
+</body>
+</html>

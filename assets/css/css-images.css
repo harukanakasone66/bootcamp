@@ -1,0 +1,9 @@
+.img-background{
+    height: 100vh;
+    width: 100%;
+    background-image: url('../images/rabbit3.jpg');
+    background-repeat: no-repeat; /* repeat x,y or repeat; no-repeat*/
+    border: 1px solid black; 
+    background-position: top center;
+    background-attachment: fixed;
+}
